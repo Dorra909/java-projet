@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <app-menu></app-menu>
+
+        <main class="main">
+    
+
+            <div class="login-page bg-image pt-8 pb-8 pt-md-12 pb-md-12 pt-lg-17 pb-lg-17" style="background-image: url('assets/images/wallpaper.jpg')">
+                <div class="container">
+                    <div class="form-box">
+                        <div class="form-tab">
+                            <ul class="nav nav-pills nav-fill" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="login-tab-2" data-toggle="tab" href="#login-2" role="tab" aria-controls="login-2" aria-selected="true">Connexion</a>
+                                </li>
+                            </ul>
+                            <div class="tab-content">
+                                <div class="">
+                                    <form (ngSubmit)="login()" [formGroup]="loginForm">
+                                        <div class="form-group">
+                                            <label for="singin-email-2">Adresse Email *</label>
+                                            <input type="text" class="form-control" id="singin-email-2" name="singin-email" required formControlName="email">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="singin-password-2">Mot De Passe *</label>
+                                            <input type="password" class="form-control" id="singin-password-2" name="singin-password" required formControlName="mp">
+                                        </div>
+
+                                        <div class="form-footer">
+                                            <button type="submit" class="btn btn-outline-primary-2">
+                                                <span>Se connecter</span>
+                                                <i class="icon-long-arrow-right"></i>
+                                            </button>
+
+                                            <span [innerHTML]="this.messageCommande"></span>
+
+                                            <p style="font-size: 14px; color: #555;">
+                                                Vous n'avez pas de compte ? 
+                                                <a href="/register" style="color: #007bff; text-decoration: none;">Créez-en un dès maintenant</a> 
+                                                pour profiter pleinement de nos offres et services.
+                                            </p>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <app-footer></app-footer>
+    </div>
+    <button id="scroll-top" title="Back to Top"><i class="icon-arrow-up"></i></button>
+
+    <div class="mobile-menu-overlay"></div>
+
+    <div class="mobile-menu-container">
+        <div class="mobile-menu-wrapper">
+            <span class="mobile-menu-close"><i class="icon-close"></i></span>
+
+            <form action="#" method="get" class="mobile-search">
+                <label for="mobile-search" class="sr-only">Search</label>
+                <input type="search" class="form-control" name="mobile-search" id="mobile-search" placeholder="Search in..." required>
+                <button class="btn btn-primary" type="submit"><i class="icon-search"></i></button>
+            </form>
+      
+        </div>
+    </div>
+</body>
+
+</html>

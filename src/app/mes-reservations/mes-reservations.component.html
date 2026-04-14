@@ -1,0 +1,105 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+   
+<head>
+      <meta charset="utf-8">
+      <meta http-equiv="x-ua-compatible" content="ie=edge">
+     
+      <meta name="description" content="">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+
+      <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo/favicon.png">
+
+      
+   </head>
+   <body>
+ 
+      <app-menu></app-menu>
+      <main>
+
+         <!-- breadcrumb area start -->
+         <section class="breadcrumb__area include-bg pt-100 pb-50">
+            <div class="container">
+               <div class="row">
+                  <div class="col-xxl-12">
+                     <div class="breadcrumb__content p-relative z-index-1">
+                        <h3 class="breadcrumb__title">Liste des Commandes</h3>
+                        
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <!-- breadcrumb area end -->
+
+         <!-- shop area start -->
+         <section class="tp-shop-area pb-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12">
+                        <div class="tp-shop-main-wrapper">
+                           
+                            <div class="tp-shop-items-wrapper tp-shop-item-primary">
+                               
+                                <table class="table" *ngIf="listReservation.length>0" style="text-align: center;">
+                                    <thead>
+                                        <tr>
+                                            
+                                            <th >Nom de client</th>
+                                            <th scope="col">Nom du produit</th>
+                                            <th scope="col">Prix (dt)</th>
+                                            <th scope="col">Adresse</th>
+                                           
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr *ngFor="let reservation of listReservation">
+                                            <th scope="row">
+                                                <div class="alert alert-light" role="alert">
+                                                    {{reservation?.client?.nom}} {{reservation?.client?.prenom}}
+                                                </div>
+                                            </th>
+                                            <td>
+                                               
+                                                <div class="alert alert-light" role="alert">
+                                                    {{reservation?.produit?.nom  }}
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="alert alert-light" role="alert">
+                                                    {{reservation?.produit?.prix }}
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="alert alert-light" role="alert">
+                                                    {{reservation?.client?.email}}
+                                                </div>
+                                            </td>
+
+                                            
+                                           
+                                         
+                                        </tr>
+                            
+                                    </tbody>
+                                </table>
+                                <div *ngIf="listReservation.length===0">
+                                    <div class="alert alert-primary" role="alert">
+                                        Pas des reservations!
+                                    </div>
+                                </div>
+                            </div>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+      </main>
+    
+      <app-footer></app-footer>
+
+   </body>
+
+</html>

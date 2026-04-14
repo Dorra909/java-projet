@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<body>
+    <div class="page-wrapper">
+        <app-menu></app-menu>
+
+        <main class="main">
+            
+            <div class="container">
+	        	<div class="page-header page-header-big text-center" style="background-image: url('assets/images/wallpaper.jpg')">
+        			<h1 class="page-title text-white">Contacter nous ! <span class="text-white">Restez en contact avec nous !</span></h1>
+	        	</div>
+            </div>
+
+            <div class="page-content pb-0">
+                <div class="container">
+                	<div class="row">
+                		<div class="col-lg-6 mb-2 mb-lg-0">
+                			<h2 class="title mb-1">Informations de contact</h2>
+                			
+                			<div class="row">
+                				<div class="col-sm-7">
+                					<div class="contact-info">
+                	
+
+                						<ul class="contact-list">
+                							<li>
+                								<i class="icon-map-marker"></i>
+	                							Kélibia Nabeul Tunisie , Code  Postal : 8035
+	                						</li>
+                							<li>
+                								<i class="icon-phone"></i>
+                								<a href="tel:#">+216 29 991 532</a>
+                							</li>
+                							<li>
+                								<i class="icon-envelope"></i>
+                                               <p>D_Easy_Shop@gmail.com</p>
+                							</li>
+                						</ul>
+                					</div>
+                				</div>
+
+                			
+                			</div>
+                		</div>
+                		<div class="col-lg-6">
+                			<h2 class="title mb-1">Avez-vous de questions?</h2>
+                			<p class="mb-2"> N'hésitez pas à remplir le formulaire ci-dessous pour entrer en contact avec nous</p>
+
+                			<form (ngSubmit)="addNewContact()" [formGroup]="ContactForm" class="contact-form mb-3">
+                				<div class="row">
+                					<div class="col-sm-6">
+                                        <label for="cname" class="sr-only">Nom</label>
+                						<input type="text" class="form-control" id="cname" placeholder="Nom *" required formControlName="nom">
+                					</div>
+
+                					<div class="col-sm-6">
+                                        <label for="cemail" class="sr-only">Email</label>
+                						<input type="email" class="form-control" id="cemail" placeholder="Email *" required formControlName="email">
+                					</div>
+                				</div>
+
+                				<div class="row">
+                					<div class="col-sm-6">
+                                        <label for="cphone" class="sr-only">Téléphone</label>
+                						<input type="tel" class="form-control" id="cphone" placeholder="Téléphone" formControlName="tlph">
+                					</div>
+
+                					<div class="col-sm-6">
+                                        <label for="csubject" class="sr-only">Sujet</label>
+                						<input type="text" class="form-control" id="csubject" placeholder="sujet" formControlName="sujet">
+                					</div>
+                				</div>
+
+                                <label for="cmessage" class="sr-only">Message</label>
+                				<textarea class="form-control" cols="30" rows="4" id="cmessage" required placeholder="Message *" formControlName="msg"></textarea>
+
+                				<button type="submit" class="btn btn-outline-primary-2 btn-minwidth-sm">
+                					<span>Envoyer</span>
+            						<i class="icon-long-arrow-right"></i>
+                				</button>
+                			</form>
+                		</div>
+                	</div>
+
+                	<hr class="mt-4 mb-5">
+
+                
+                </div>
+            	
+            </div>
+        </main>
+
+        <app-footer></app-footer>
+    </div>
+    <div class="mobile-menu-overlay"></div>
+
+    <div class="mobile-menu-container">
+        <div class="mobile-menu-wrapper">
+            <span class="mobile-menu-close"><i class="icon-close"></i></span>
+
+            <form action="#" method="get" class="mobile-search">
+                <label for="mobile-search" class="sr-only">Search</label>
+                <input type="search" class="form-control" name="mobile-search" id="mobile-search" placeholder="Search in..." required>
+                <button class="btn btn-primary" type="submit"><i class="icon-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

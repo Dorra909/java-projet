@@ -1,0 +1,117 @@
+/* Style général du corps */
+body {
+    background-color: #f9f4ef; /* Fond beige doux */
+    font-family: 'Arial', sans-serif;
+    color: #5a4e4d; /* Couleur de texte principale */
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Style pour l'en-tête de la page avec l'image de fond */
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0; /* Espacement vertical pour ajuster la hauteur */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .page-title {
+    font-size: 3rem;
+    text-align: center;
+    color: #ffffff; /* Couleur blanche pour le texte */
+    padding: 20px;
+    background-color: rgba(90, 78, 77, 0.7); /* Fond transparent avec un beige doux */
+    border-radius: 10px;
+    margin-top: 20px;
+    display: inline-block;
+  }
+  
+  /* Style des sections de contenu */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 2rem;
+    color: #6e675f; /* Couleur beige foncé */
+    margin-bottom: 20px;
+  }
+  
+  h2.title::after {
+    content: ''; /* Ligne décorative sous le titre */
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #d4c5ae; /* Couleur d'accent beige clair */
+    margin-top: 10px;
+  }
+  
+  /* Style pour les paragraphes */
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #5a4e4d; /* Texte principal en beige foncé */
+    margin-bottom: 20px;
+    text-align: justify;
+  }
+  
+  /* Style pour les boutons */
+  .btn-primary {
+    background-color: #c8b9a6; /* Beige doux pour les boutons */
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background-color: #b19b8d; /* Changement de couleur au survol */
+  }
+  
+  
+  /* Style pour le menu mobile */
+  .mobile-menu-container {
+    background-color: #f9f4ef;
+  }
+  
+  .mobile-menu-wrapper {
+    padding: 20px;
+  }
+  
+  .mobile-menu-close {
+    color: #5a4e4d;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  /* Style des formulaires */
+  input[type="search"] {
+    border: 1px solid #d4c5ae;
+    padding: 8px;
+    border-radius: 5px;
+    width: calc(100% - 50px);
+    margin-right: 5px;
+  }
+  
+  input[type="search"]:focus {
+    outline: none;
+    border-color: #b19b8d;
+  }
+  
+  /* Style pour le fond de la page de menu mobile */
+  .mobile-menu-overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  /* Espacement général des sections */
+  .page-content {
+    padding-bottom: 40px;
+  }
+  

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<app-menu></app-menu>
+<body>
+    <div class="page-wrapper">
+     
+        <main class="main">
+
+            <div class="login-page bg-image pt-8 pb-8 pt-md-12 pb-md-12 pt-lg-17 pb-lg-17" style="background-image: url('assets/images/wallpaper.jpg')">
+                <div class="container">
+                    <div class="form-box">
+                        <div class="form-tab">
+                            <ul class="nav nav-pills nav-fill" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="register-tab-2" data-toggle="tab" href="#register-2" role="tab" aria-controls="register-2" aria-selected="true">Créer Un Compte</a>
+                                </li>
+                            </ul>
+                            <div class="tab-content">
+                                <div class="tab-pane fade show active" id="register-2" role="tabpanel" aria-labelledby="register-tab-2">
+                                    <form (ngSubmit)="addNewClient()" [formGroup]="ClientForm">
+                                        <div class="form-group">
+                                            <label for="register-email-2">Nom*</label>
+                                            <input type="text" class="form-control" id="register-email-2" name="register-email" required formControlName="nom">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="register-password-2">Prénom *</label>
+                                            <input type="text" class="form-control" id="register-password-2" name="register-password" required formControlName="prenom">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="register-password-2">Email *</label>
+                                            <input type="email" class="form-control" id="register-password-2" name="register-password" required formControlName="email">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="register-password-2">Mot de passe *</label>
+                                            <input type="password" class="form-control" id="register-password-2" name="register-password" required formControlName="mp">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="register-password-2">Téléphone *</label>
+                                            <input type="tel" class="form-control" id="register-password-2" name="register-password" required formControlName="tlph">
+                                        </div>
+
+                                        <div class="form-footer">
+                                            <button type="submit" class="btn btn-outline-primary-2">
+                                                <span>Créer</span>
+                                                <i class="icon-long-arrow-right"></i>
+                                            </button>
+                                            <span [innerHTML]="this.messageCommande"></span>
+                                            <a href="/login"></a>
+                                            
+
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox" class="custom-control-input" id="register-policy-2" required>
+                                                <label class="custom-control-label" for="register-policy-2">I agree to the <a href="#">privacy policy</a> *</label>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <app-footer></app-footer>
+    </div>
+
+    <button id="scroll-top" title="Back to Top"><i class="icon-arrow-up"></i></button>
+
+    <div class="mobile-menu-overlay"></div>
+
+    <div class="mobile-menu-container">
+        <div class="mobile-menu-wrapper">
+            <span class="mobile-menu-close"><i class="icon-close"></i></span>
+
+            <form action="#" method="get" class="mobile-search">
+                <label for="mobile-search" class="sr-only">Search</label>
+                <input type="search" class="form-control" name="mobile-search" id="mobile-search" placeholder="Search in..." required>
+                <button class="btn btn-primary" type="submit"><i class="icon-search"></i></button>
+            </form>
+
+            
+        </div>
+    </div>
+
+    <div class="modal fade" id="signin-modal" tabindex="-1" role="dialog" aria-labelledby="signin-modal-label" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="signin-modal-label">Sign In</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true"><i class="icon-close"></i></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

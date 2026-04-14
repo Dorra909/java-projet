@@ -1,0 +1,26 @@
+.heading {
+    text-align: center; /* Aligner le texte au centre */
+    margin-bottom: 40px; /* Espace en bas de la section */
+    padding: 20px;
+    background-color: #ffffff; /* Fond blanc */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre douce */
+  }
+  
+  .heading .title {
+    font-size: 2.5rem; /* Taille de police pour le titre */
+    color: #2a9d8f; /* Couleur principale (vert doux) */
+    margin: 0;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .heading .title::after {
+    content: ''; /* Ligne décorative sous le titre */
+    display: block;
+    width: 60px; /* Largeur de la ligne */
+    height: 4px; /* Hauteur de la ligne */
+    background-color: #f4a261; /* Couleur d'accent (orange doux) */
+    margin: 10px auto 0; /* Centrage automatique */
+  }
+  
